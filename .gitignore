@@ -1,0 +1,8 @@
+build/
+install/
+log/
+__pycache__/
+*.pyc
+.vscode/
+inspection_results/
+src/defect_detection/results/
